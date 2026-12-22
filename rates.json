@@ -1,16 +1,16 @@
 {
-  "updated": "2026-12-21T04:33:09Z",
+  "updated": "2026-12-22T05:53:22Z",
   "source": "open.er-api.com",
   "base": "VND",
   "note": "VND per 1 unit of each currency. Overwritten daily by GitHub Actions.",
   "rates": {
-    "USD": 26056.8,
-    "AUD": 16843.7,
-    "JPY": 161.1937,
-    "INR": 281.4363,
-    "EUR": 27836.8,
-    "GBP": 33306.8,
-    "SGD": 20010.3,
-    "CAD": 18074.5
+    "USD": 26082.4,
+    "AUD": 16921.0,
+    "JPY": 161.3151,
+    "INR": 281.9824,
+    "EUR": 27906.6,
+    "GBP": 33331.5,
+    "SGD": 20043.9,
+    "CAD": 18129.7
   }
 }
